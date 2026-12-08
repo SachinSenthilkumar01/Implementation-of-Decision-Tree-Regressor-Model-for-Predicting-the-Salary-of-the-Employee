@@ -73,8 +73,8 @@ dt=DecisionTreeRegressor()
 
 dt.fit(x_train,y_train)
 y_pred=dt.predict(x_test)
-print("Name: B Surya Prakash")
-print("Reg No: 212224230281")
+print("Name: SACHINS.B")
+print("Reg No: 212225040353")
 print(y_pred)
 
 from sklearn import metrics
